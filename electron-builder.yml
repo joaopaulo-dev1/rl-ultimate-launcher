@@ -1,0 +1,11 @@
+appId: com.sam.rlultimatelauncher
+productName: RL Ultimate Launcher
+files:
+  - dist/**/*
+  - package.json
+directories:
+  output: release
+win:
+  target: nsis
+linux:
+  target: AppImage

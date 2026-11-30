@@ -1,0 +1,32 @@
+:root {
+  --ut-bg-primary: #0d1117;
+  --ut-bg-panel: #161b22;
+  --ut-bg-panel-raised: #1f2733;
+  --ut-accent-gold: #d4af37;
+  --ut-accent-coin: #f2c94c;
+  --ut-text-primary: #ffffff;
+  --ut-text-dim: #8b94a3;
+  --ut-divider: #2a313d;
+
+  --tier-bronze: #a9712b;
+  --tier-silver: #c0c4ca;
+  --tier-gold: #d4af37;
+  --tier-totw: #231f20;
+  --tier-icon: #f5e7c1;
+  --tier-hero: #1e4d3b;
+
+  --font-display: "Oswald", "Barlow Condensed", sans-serif;
+  --font-ui: "Inter", "Roboto Condensed", sans-serif;
+
+  --radius-card: 6px;
+  --grid-gap: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  color: var(--ut-text-primary);
+  background: var(--ut-bg-primary);
+}
